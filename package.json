@@ -1,0 +1,36 @@
+{
+  "name": "plagiarism-ai-detection-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plagiarism and AI-writing detection PoC involving the Web SDK by Nutrient.io",
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,magenta \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "tsx watch --env-file-if-exists=.env server/index.ts",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "tsx --env-file-if-exists=.env server/index.ts",
+    "samples": "tsx --env-file-if-exists=.env scripts/make-samples.ts",
+    "eval": "tsx --env-file-if-exists=.env scripts/eval.ts",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "node scripts/copy-sdk-assets.mjs"
+  },
+  "dependencies": {
+    "@nutrient-sdk/viewer": "^1.26.0",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.0.7",
+    "pdf-lib": "^1.17.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

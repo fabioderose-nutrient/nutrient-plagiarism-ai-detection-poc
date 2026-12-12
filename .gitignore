@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.cache/
+customer/
+_shared/
+output/
+*.zip
+*.log
+.DS_Store
+client/public/nutrient-viewer-lib/

@@ -1,0 +1,134 @@
+{
+  "01-student-essay-mixed-sources.pdf": {
+    "title": "Lighthouses: Engineering at the Edge of the Sea",
+    "paragraphs": [
+      {
+        "origin": "ai",
+        "note": "Generated with gpt-4o",
+        "text": "For centuries, lighthouses have stood as vital sentinels along the world's coastlines, guiding mariners through treacherous waters and preventing countless shipwrecks. Their history, rooted deeply in maritime tradition, reflects both technological advancements and human ingenuity. Emerging as simple fires on hilltops in ancient times, they evolved into intricate structures equipped with powerful lenses and lighting systems, transforming into iconic symbols of safety and resilience. Beyond their practical utility, lighthouses hold significant historical and cultural importance, often representing the spirit of exploration and the relentless pursuit of progress. Their presence continues to capture the imagination, embodying not only the rugged beauty of the sea but also the enduring relationship between humans and the vast, unpredictable ocean. The tale of lighthouses is as much about human perseverance as it is about technological evolution, illustrating their enduring relevance in both past and present maritime navigation."
+      },
+      {
+        "origin": "web-verbatim",
+        "note": "Copied word for word from Wikipedia, article Lighthouse",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lighthouse",
+        "text": "The modern era of lighthouses began at the turn of the 18th century, as the number of lighthouses being constructed increased significantly due to much higher levels of transatlantic commerce. Advances in structural engineering and new and efficient lighting equipment allowed for the creation of larger and more powerful lighthouses, including ones exposed to the sea. The function of lighthouses was gradually changed from indicating ports to the providing of a visible warning against shipping hazards, such as rocks or reefs."
+      },
+      {
+        "origin": "web-verbatim",
+        "note": "Copied word for word from Wikipedia, article Fresnel lens",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fresnel_lens",
+        "text": "The simpler dioptric (purely refractive) form of the lens was first proposed by Georges-Louis Leclerc, Comte de Buffon, and independently reinvented by the French physicist Augustin-Jean Fresnel (1788–1827) for use in lighthouses. The catadioptric (combining refraction and reflection) form of the lens, entirely invented by Fresnel, has outer prismatic elements that use total internal reflection as well as refraction to capture more oblique light from the light source and add it to the beam, making it visible at greater distances."
+      },
+      {
+        "origin": "ai",
+        "note": "Generated with gpt-5.5",
+        "text": "In the nineteenth century, a lighthouse keeper lived a lonely but important life, often in a small cottage beside the tower, far from towns and neighbours. Each day began with checking the weather, cleaning the lantern room, polishing the glass lenses, and making sure the lamps had enough oil or fuel for the coming night. The keeper trimmed wicks, wound clockwork mechanisms that turned the light, and kept detailed records of ships, storms, and supplies. At sunset, the lamp had to be lit without fail, because sailors depended on its beam to avoid rocks, reefs, and dangerous shores. During storms, the keeper might stay awake all night, watching the light and listening to the wind batter the tower. Although the work was repetitive and isolated, it required discipline, courage, and a strong sense of duty."
+      },
+      {
+        "origin": "web-edited",
+        "note": "Copied from Wikipedia, article Lighthouse, with a few words swapped",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lighthouse",
+        "text": "One such influence was Robert Stevenson, himself a seminal figure in the development of lighthouse design and construction. His greatest achievement was the construction of the Bell Rock Lighthouse in 1810, one of the most impressive feats of engineering of the age. This structure was based upon Smeaton's design, but with several improved features, such as the incorporation of rotating lights, alternating between red and white. Stevenson worked for the Northern Lighthouse Board for nearly fifty years during which time he designed and oversaw the construction and later improvement of numerous lighthouses. He innovated in the choice of light sources, mountings, reflector design, the use of Fresnel lenses, and in rotation and shuttering systems providing lighthouses with individual signatures allowing them to be identified by seafarers. He additionally invented the movable jib and the balance-crane as a necessary part for lighthouse construction."
+      },
+      {
+        "origin": "web-paraphrase",
+        "note": "Wikipedia paragraph on the Eddystone Lighthouse, reworded sentence by sentence with gpt-4.1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eddystone_Lighthouse",
+        "text": "The Eddystone Rocks form a large reef located about 12 miles (19 km) south-southwest of Plymouth Sound, a key naval harbor in England, and roughly halfway between Lizard Point in Cornwall and Start Point. During high spring tides, these rocks are submerged, and their presence was so dreaded by sailors entering the English Channel that many would steer close to the French coastline to avoid them. This practice not only caused shipwrecks near the Eddystone Rocks but also led to disasters along the northern French coast and around the Channel Islands. Due to the persistent swell and the challenge of securing a position on the rocks, it was many years before any kind of warning marker was attempted there."
+      },
+      {
+        "origin": "web-verbatim",
+        "note": "Copied word for word from the 1911 Encyclopaedia Britannica (public domain, human-written)",
+        "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lighthouse",
+        "text": "Eddystone (Winstanley’s Tower).—The Eddystone rocks, which lie about 14 m. off Plymouth, are fully exposed to south-west seas. The reef is submerged at high water of spring tides. Four towers have been constructed on the reef. The first lighthouse (fig. 2) was polygonal in plan and highly ornamented with galleries and projections which offered considerable resistance to the sea stroke. The work was begun by Henry Winstanley, a gentleman of Essex, in 1695. In 1698 it was finished to a height of 80 ft. to the wind vane and the light exhibited, but in the following year, in consequence of damage by storms, the tower was increased in diameter from 16 ft. to 24 ft. by the addition of an outer ring of masonry and made solid to a height of 20 ft. above the rock, the tower being raised to nearly 120 ft. The work was completed in the year 1700. The lower part of the structure appears to have been of stone, the upper part and lantern of timber. During the great storm of the 20th of November 1703 the tower was swept away, those in it at the time, including the builder, being drowned."
+      },
+      {
+        "origin": "ai",
+        "note": "Generated with gpt-6.2-sol",
+        "text": "Satellite navigation has changed how sailors find their way, but it has not made lighthouses obsolete. A dot on a screen can show a crew where they are, while a familiar flash on the horizon can help them confirm what they see as they approach a harbor. If a receiver fails or loses its signal, that light can still offer a point of reference. Lighthouses also preserve a part of coastal history, reminding us of the people who kept those lights burning long before navigation went digital. Their value today is not that they can do everything a satellite can. It is that, after centuries of change, a light on shore can still help guide someone safely home."
+      }
+    ]
+  },
+  "02-short-story-ai-generated.pdf": {
+    "title": "The Night Ferry",
+    "paragraphs": [
+      {
+        "origin": "ai",
+        "note": "Generated with gpt-5.5",
+        "text": "By the time the ferry groaned away from the quay, the town had already begun to pretend it did not know me. Its lamps stood in a yellow row along the waterfront, blurred by rain and diesel smoke, each one wearing the same tired halo it had worn through all my childhood winters. Behind them rose the warehouses, the church steeple, the black shoulders of the hill where our street climbed and narrowed and finally gave up. I stood at the rail with my collar turned up, one hand around the strap of my bag, and watched the gap of dark water open between the hull and the stones. Someone on deck laughed, then coughed, then went inside. I stayed where I was."
+      },
+      {
+        "origin": "ai",
+        "note": "Generated with gpt-5.5",
+        "text": "I had told my mother I would be back by Sunday, though neither of us had believed it. She had stood in the kitchen with the kettle hissing behind her, polishing the same clean spoon with the corner of a dishcloth. Since my father died she had become very careful with small objects, as if they might otherwise vanish too. “You’ll catch cold on the water,” she said, which meant, Don’t go, and also, Go if you must, and also, I am tired of asking. I kissed her cheek and felt the bones there, delicate and indignant. In the hall, the house smelled of damp wool, coal dust, and the oranges she bought every Christmas whether we could afford them or not."
+      },
+      {
+        "origin": "ai",
+        "note": "Generated with gpt-5.5",
+        "text": "For years I had imagined leaving as a dramatic act, a door slammed so hard the glass cracked, a letter left on the mantel, a train taken before dawn. Instead there had been only the ordinary sequence of departure: boots laced, fare paid, bag stowed, ticket kept dry in my pocket. Even my reasons had lost their sharp edges. I was not fleeing any one disgrace, nor following any certain promise. I was simply worn through by the town’s knowing: the butcher who remembered my first prize at school, the postmistress who lowered her voice when she asked after Mother, the men outside the hotel who still called me by my father’s name. Every street contained an earlier version of me, and all of them wanted something."
+      },
+      {
+        "origin": "ai",
+        "note": "Generated with gpt-5.5",
+        "text": "The ferry pushed into the channel, and the wind found its strength. Waves struck the bow with the sound of furniture being moved in an upstairs room. Across the water, the island lights appeared and disappeared as the vessel rose and dipped; ahead lay the railway terminus, and beyond that a city large enough, I hoped, to misplace me. I took from my coat the key to our front door. It was warm from my body, brass worn smooth at the teeth, threaded onto a ring with the little tin fish I had won at a fair when I was nine. I had meant to leave it under the geranium pot, but in the end I had carried it away."
+      },
+      {
+        "origin": "ai",
+        "note": "Generated with gpt-5.5",
+        "text": "There are moments in life that announce themselves with trumpets, and others that arrive disguised as bad weather. Mine came halfway across, when the town had diminished to a scatter of embers under the hill and the sea had erased the shape of the quay. I understood, without panic or triumph, that I would not return. Not for Sunday dinner, not to collect the books I had left stacked beside the bed, not even to stand beside the grave where my father lay beneath a name the rain was slowly softening. I closed my fist around the key, felt its small resistance, then opened my hand over the side. It fell without gleam or sound, swallowed at once by the black water."
+      },
+      {
+        "origin": "ai",
+        "note": "Generated with gpt-5.5",
+        "text": "After that, nothing changed, and everything did. The engines kept their steady labor. The deck lights flickered. Rain needled my face until I could taste salt at the corners of my mouth. Yet the air seemed larger, as if some invisible roof had lifted from above me. When the ferry horn sounded, long and mournful, I did not hear it as a farewell but as an animal calling into unfamiliar country. I picked up my bag and went inside among the sleeping passengers, the vending machine’s pale glow, the smell of coffee burnt to bitterness. In the window, my reflection hovered over the dark sea: older than I had expected, younger than I felt, and already becoming someone the town would not recognize."
+      }
+    ]
+  },
+  "03-classic-novel-human-written.pdf": {
+    "title": "Excerpt from a French novel of 1885",
+    "paragraphs": [
+      {
+        "origin": "web-verbatim",
+        "note": "Human-written, public domain (Maupassant, Bel-Ami, 1885), copied from Wikisource",
+        "sourceUrl": "https://fr.wikisource.org/wiki/Bel-Ami%2F%C3%89dition_Ollendorff%2C_1901%2FPremi%C3%A8re_Partie%2FI",
+        "text": "Il marchait ainsi qu’au temps où il portait l’uniforme des hussards, la poitrine bombée, les jambes un peu entr’ouvertes comme s’il venait de descendre de cheval ; et il avançait brutalement dans la rue pleine de monde, heurtant les épaules, poussant les gens pour ne point se déranger de sa route. Il inclinait légèrement sur l’oreille son chapeau à haute forme assez défraîchi, et battait le pavé de son talon. Il avait l’air de toujours défier quelqu’un, les passants, les maisons, la ville entière, par chic de beau soldat tombé dans le civil."
+      },
+      {
+        "origin": "web-verbatim",
+        "note": "Human-written, public domain (Maupassant, Bel-Ami, 1885), copied from Wikisource",
+        "sourceUrl": "https://fr.wikisource.org/wiki/Bel-Ami%2F%C3%89dition_Ollendorff%2C_1901%2FPremi%C3%A8re_Partie%2FI",
+        "text": "Il tourna vers la Madeleine et suivit le flot de foule qui coulait accablé par la chaleur. Les grands cafés, pleins de monde, débordaient sur le trottoir, étalant leur public de buveurs sous la lumière éclatante et crue de leur devanture illuminée. Devant eux, sur de petites tables carrées ou rondes, les verres contenaient des liquides rouges, jaunes, verts, bruns, de toutes les nuances ; et dans l’intérieur des carafes on voyait briller les gros cylindres transparents de glace qui refroidissaient la belle eau claire."
+      },
+      {
+        "origin": "web-verbatim",
+        "note": "Human-written, public domain (Maupassant, Bel-Ami, 1885), copied from Wikisource",
+        "sourceUrl": "https://fr.wikisource.org/wiki/Bel-Ami%2F%C3%89dition_Ollendorff%2C_1901%2FPremi%C3%A8re_Partie%2FI",
+        "text": "Il se dit :« Il faut que je gagne dix heures et je prendrai mon bock à l’Américain. Nom d’un chien ! que j’ai soif tout de même ! » Et il regardait tous ces hommes attablés et buvant, tous ces hommes qui pouvaient se désaltérer tant qu’il leur plaisait. Il allait, passant devant les cafés d’un air crâne et gaillard, et il jugeait d’un coup d’oeil, à la mine, à l’habit, ce que chaque consommateur devait porter d’argent sur lui. Et une colère l’envahissait contre ces gens assis et tranquilles. En fouillant leurs poches, on trouverait de l’or, de la monnaie blanche et des sous. En moyenne, chacun devait avoir au moins deux louis ; ils étaient bien une centaine au café ; cent fois deux louis font quatre mille francs ! Il murmurait : « Les cochons ! » tout en se dandinant avec grâce. S’il avait pu en tenir un au coin d’une rue, dans l’ombre bien noire, il lui aurait tordu le cou, ma foi, sans scrupule, comme il faisait aux volailles des paysans, aux jours de grandes manœuvres."
+      },
+      {
+        "origin": "web-verbatim",
+        "note": "Human-written, public domain (Maupassant, Bel-Ami, 1885), copied from Wikisource",
+        "sourceUrl": "https://fr.wikisource.org/wiki/Bel-Ami%2F%C3%89dition_Ollendorff%2C_1901%2FPremi%C3%A8re_Partie%2FI",
+        "text": "Et il se rappelait ses deux années d’Afrique, la façon dont il rançonnait les Arabes dans les petits postes du Sud. Et un sourire cruel et gai passa sur ses lèvres au souvenir d’une escapade qui avait coûté la vie à trois hommes de la tribu des Ouled-Alane et qui leur avait valu, à ses camarades et à lui, vingt poules, deux moutons et de l’or, et de quoi rire pendant six mois."
+      },
+      {
+        "origin": "web-verbatim",
+        "note": "Human-written, public domain (Maupassant, Bel-Ami, 1885), copied from Wikisource",
+        "sourceUrl": "https://fr.wikisource.org/wiki/Bel-Ami%2F%C3%89dition_Ollendorff%2C_1901%2FPremi%C3%A8re_Partie%2FI",
+        "text": "À Paris, c’était autre chose. On ne pouvait pas marauder gentiment, sabre au côté et revolver au poing, loin de la justice civile, en liberté. Il se sentait au cœur tous les instincts du sous-off lâché en pays conquis. Certes il les regrettait, ses deux années de désert. Quel dommage de n’être pas resté là-bas ! Mais voilà, il avait espéré mieux en revenant. Et maintenant !… Ah ! oui, c’était du propre, maintenant !"
+      },
+      {
+        "origin": "web-verbatim",
+        "note": "Human-written, public domain (Maupassant, Bel-Ami, 1885), copied from Wikisource",
+        "sourceUrl": "https://fr.wikisource.org/wiki/Bel-Ami%2F%C3%89dition_Ollendorff%2C_1901%2FPremi%C3%A8re_Partie%2FI",
+        "text": "Duroy, surpris, le regardait. Il était bien changé, bien mûri. Il avait maintenant une allure, une tenue, un costume d’homme posé, sûr de lui, et un ventre d’homme qui dîne bien. Autrefois il était maigre, mince et souple, étourdi, casseur d’assiettes, tapageur et toujours en train. En trois ans Paris en avait fait quelqu’un de tout autre, de gros et de sérieux, avec quelques cheveux blancs sur les tempes, bien qu’il n’eût pas plus de vingt-sept ans."
+      },
+      {
+        "origin": "web-verbatim",
+        "note": "Human-written, public domain (Maupassant, Bel-Ami, 1885), copied from Wikisource",
+        "sourceUrl": "https://fr.wikisource.org/wiki/Bel-Ami%2F%C3%89dition_Ollendorff%2C_1901%2FPremi%C3%A8re_Partie%2FI",
+        "text": "Forestier s’arrêta net : — Ne fais pas ça, c’est stupide, quand tu devrais gagner dix mille francs. Tu te fermes l’avenir du coup. Dans ton bureau, au moins, tu es caché, personne ne te connaît, tu peux en sortir, si tu es fort, et faire ton chemin. Mais une fois écuyer, c’est fini. C’est comme si tu étais maître d’hôtel dans une maison où Tout-Paris va dîner. Quand tu auras donné des leçons d’équitation aux hommes du monde ou à leurs fils, ils ne pourront plus s’accoutumer à te considérer comme leur égal."
+      }
+    ]
+  }
+}

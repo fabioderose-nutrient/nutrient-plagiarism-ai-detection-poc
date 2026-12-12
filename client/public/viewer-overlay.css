@@ -1,0 +1,13 @@
+/* Loaded inside the viewer: styles for the overlay drawn around the active finding. */
+.detector-frame {
+  animation: detector-pulse 1.4s ease-out 2;
+}
+
+@keyframes detector-pulse {
+  0% { box-shadow: 0 0 0 0 currentColor; }
+  100% { box-shadow: 0 0 0 14px transparent; }
+}
+
+.detector-callout a:hover {
+  color: #e0d1ff;
+}
